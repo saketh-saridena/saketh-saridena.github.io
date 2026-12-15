@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Saketh Saridena | AI Engineer &amp; Data Scientist</title>
-  <meta name="description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog.">
+  <meta name="description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed enterprise AI agents on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog.">
   <meta name="author" content="Saketh Saridena">
   <link rel="canonical" href="https://sakethsaridena.com/">
   <meta name="theme-color" content="#f4f7fc" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Saketh Saridena">
   <meta property="og:title" content="Saketh Saridena | AI Engineer &amp; Data Scientist">
-  <meta property="og:description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog.">
+  <meta property="og:description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed enterprise AI agents on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog.">
   <meta property="og:url" content="https://sakethsaridena.com/">
   <meta property="og:image" content="https://sakethsaridena.com/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Saketh Saridena | AI Engineer &amp; Data Scientist">
-  <meta name="twitter:description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog.">
+  <meta name="twitter:description" content="Saketh Saridena, AI engineer and data scientist in Redmond, WA. Builds governed enterprise AI agents on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog.">
   <meta name="twitter:image" content="https://sakethsaridena.com/assets/og-image.png">
   <meta name="twitter:image:alt" content="Saketh Saridena, AI engineer and data scientist, on a navy card with a rising data line.">
 
@@ -76,6 +76,7 @@
     "Multi-agent Systems",
     "LangGraph",
     "Azure Databricks",
+    "AWS",
     "MLflow",
     "Large Language Models",
     "LLM Evaluation",
@@ -170,7 +171,7 @@
         <div class="hero-grid">
           <h1 class="hero-name" id="hero-name"><span>Saketh</span> <span>Saridena</span></h1>
           <p class="hero-role">AI engineer and data scientist in Redmond, WA</p>
-          <p class="hero-intro">I take LLM agents from prototype to governed production: multi-agent systems on Azure Databricks with LangGraph, MLflow and Unity Catalog, deployed on-site with enterprise business teams. Associate Consultant in AI Engineering at <strong>Applexus Technologies</strong>, with an M.S. in Data Science from <strong>CU Boulder</strong>.</p>
+          <p class="hero-intro">I take AI agents from prototype to governed production: multi-agent systems on Azure, Databricks and AWS with LangGraph, MLflow and Unity Catalog, built and deployed with enterprise business teams. Associate Consultant in AI Engineering at <strong>Applexus Technologies</strong>, with an M.S. in Data Science from <strong>CU Boulder</strong>.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#work">
               <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-arrow-down"/></svg>
@@ -207,15 +208,16 @@
           <div>
             <h3>Associate Consultant, AI Engineering</h3>
             <p class="job-org"><strong>Applexus Technologies</strong>, Seattle, WA</p>
-            <p class="job-note">AI engineer on client-facing Databricks engagements. I scope the use case with the business team, build the agents, deploy them in the client's Azure Databricks workspace and stay through go-live.</p>
+            <p class="job-note">AI engineer on client-facing engagements. I scope the use case with the business team, build the agents, deploy them in the client's environment and stay through go-live.</p>
             <ul>
-              <li>Design and ship domain-specific AI agents for finance, spend analytics, supply chain and predictive maintenance, giving business teams natural-language access to governed data through Unity Catalog.</li>
-              <li>Build and maintain the multi-agent orchestration in LangGraph: a supervisor over domain specialists, planner and executor on different model tiers to control cost, deterministic routing where no model is needed, and human review before write-back.</li>
-              <li>Deploy on Databricks Apps and Model Serving with FastAPI back ends and React or Dash front ends, with MLflow tracing on every run.</li>
-              <li>Build EULR, Applexus's data and use-case discovery accelerator for Databricks: a LangGraph agent layer over a FastAPI back end and a React front end.</li>
-              <li>Run Databricks self-service training sessions for client data teams.</li>
+              <li>Architected and built Applexus's accelerator for governed AI, which reads enterprise metadata, proposes business meaning and serves agents only the context a named reviewer has approved, with hybrid keyword and vector search, a knowledge graph and an audit ledger.</li>
+              <li>Built a governed finance agent on Databricks: a LangGraph planner routes each question to the right tool, the model reports only figures the tools calculate, and an automated release gate checks tool routing, grounded numbers and red-team cases before each deployment.</li>
+              <li>Protected sensitive data by running every query as the signed-in user, masking personal data before it reaches models, traces and audit logs, and routing all model calls through Databricks AI Gateway.</li>
+              <li>Built a preventive-maintenance agent for a large industrial operator that grades maintenance plans and recommends asset-level strategy from failure history. A deterministic tool library makes every decision, the model only explains it, and no change goes through until a planner with the right role approves it.</li>
+              <li>Placed 2nd of 31 companies at the SAP Business AI Platform Hackathon with a cost-comparison agent for a global life-sciences customer, built in three days, with on-behalf-of-user authorization that fails closed and a check of every reported figure.</li>
+              <li>Developed EULR, Applexus's data and use-case discovery accelerator: LangGraph agents over a FastAPI back end and a React front end that show clients what data they hold and which AI use cases it can support.</li>
             </ul>
-            <p class="stack">Python, LangGraph, LangChain, MLflow, Azure Databricks (Unity Catalog, Delta Lake, Databricks Apps, Model Serving), PySpark, FastAPI, React</p>
+            <p class="stack">Python, LangGraph, LangChain, MLflow, Azure Databricks (Unity Catalog, Delta Lake, Databricks Apps, Model Serving, AI Gateway, Vector Search), PySpark, FastAPI, React, OAuth 2.0</p>
           </div>
         </li>
         <li class="job">
@@ -225,7 +227,7 @@
             <p class="job-org"><strong>Applexus Technologies</strong>, Seattle, WA</p>
             <p class="job-note">Joined after my M.S. and was promoted to Associate Consultant after nine months.</p>
             <ul>
-              <li>Built production agents on Azure Databricks with LangGraph and MLflow for finance, spend analytics, supply chain and promotions, and fixed the state-management and over-planning problems that surfaced before deployment.</li>
+              <li>Built production agents on Azure Databricks with LangGraph and MLflow for spend analytics, supply chain and promotions, and fixed the state-management and over-planning problems that surfaced before deployment.</li>
               <li>Engineered an internal AI-powered EDA platform in Python, Node.js and Electron with 50+ statistical tests, local LLM interpretation with Ollama and automated PPTX and PDF reports, cutting EDA cycle time by about 50%.</li>
               <li>Ran AI and ML feasibility assessments for 10+ enterprise use cases, including Databricks and Snowflake platform comparisons, and built spend-analytics and demand-forecasting pipelines on Azure Databricks.</li>
               <li>Represented Applexus at an on-site client hackathon and at Databricks Data + AI Summit 2026.</li>
@@ -278,17 +280,17 @@
     <section class="section wrap" id="work" aria-labelledby="work-title">
       <div class="section-head">
         <h2 id="work-title">Selected work</h2>
-        <p>Production AI agents from my work at Applexus, an open-source tool for coding agents, and two data science projects with their results.</p>
+        <p>AI agents from my work at Applexus, an open-source tool for coding agents, and two data science projects with their results.</p>
       </div>
 
       <div class="work">
         <article class="study" aria-labelledby="w-agents">
           <div>
-            <p class="kicker">Applexus Technologies, client work</p>
+            <p class="kicker">Applexus Technologies, company and client work</p>
             <h3 id="w-agents">Governed AI agents on Azure Databricks</h3>
             <p class="summary">Domain agents for finance, spend analytics, supply chain and predictive maintenance that answer business questions in natural language over governed data in Unity Catalog. I scope each use case with the business team, build the agents and deploy them in the client's workspace through go-live.</p>
             <p class="result">A LangGraph supervisor routes each question; planner and executor run on different model tiers to control cost, and a person reviews anything before it is written back.</p>
-            <p class="note">Client work, so there is no public code. The diagram shows the architecture.</p>
+            <p class="note">Company and client work, so there is no public code. The diagram shows the architecture.</p>
             <p class="stack">LangGraph, LangChain, MLflow, Unity Catalog, Databricks Apps, Model Serving, FastAPI, React</p>
           </div>
           <figure>
@@ -542,6 +544,42 @@
       </ul>
     </section>
 
+    <!-- Accolades -->
+    <section class="section wrap" id="accolades" aria-labelledby="accolades-title">
+      <div class="section-head">
+        <h2 id="accolades-title">Accolades</h2>
+      </div>
+      <ul class="papers">
+        <li class="paper">
+          <p class="paper-type"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>Hackathon</p>
+          <h3>2nd of 31 companies, SAP Business AI Platform Hackathon</h3>
+          <p>A cost-comparison agent for a global life-sciences customer, built in three days with on-behalf-of-user authorization that fails closed.</p>
+          <p class="venue">SAP, Oct 2026</p>
+        </li>
+        <li class="paper">
+          <p class="paper-type"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>Award</p>
+          <h3>Applexus GEM Award</h3>
+          <p>Company-wide recognition for early-career impact.</p>
+          <p class="venue">Applexus Technologies, Q2 2026</p>
+        </li>
+        <li class="paper">
+          <p class="paper-type"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-check"/></svg>Certification</p>
+          <h3>Databricks Certified Generative AI Engineer Associate</h3>
+          <p>Building, evaluating and deploying generative AI applications on Databricks.</p>
+          <p class="venue">Databricks, Dec 2026</p>
+          <div class="links">
+            <a class="text-link" href="https://credentials.databricks.com/5180e577-6f8a-4853-9eb5-f2349af4b587"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-external"/></svg><span>Credential</span><span class="visually-hidden">: Databricks Certified Generative AI Engineer Associate</span></a>
+          </div>
+        </li>
+        <li class="paper">
+          <p class="paper-type"><svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-award"/></svg>Hackathon</p>
+          <h3>Top-5 finish, DaSSA Hackathon</h3>
+          <p>Predictive maintenance for aluminum recycling from furnace sensor data. <a href="#w-maint">See the project</a>.</p>
+          <p class="venue">CU Boulder, 2023</p>
+        </li>
+      </ul>
+    </section>
+
     <!-- About -->
     <section class="section wrap" id="about" aria-labelledby="about-title">
       <div class="section-head">
@@ -567,10 +605,11 @@
         <div>
           <h3>Skills</h3>
           <dl class="skills">
-            <div><dt>Agentic AI and LLMs</dt><dd>LangGraph, LangChain, multi-agent orchestration, MCP, RAG, Databricks Vector Search, prompt engineering, LLM evaluation, Ollama, LiteLLM, Hugging Face</dd></div>
-            <div><dt>ML and MLOps</dt><dd>PyTorch, TensorFlow, scikit-learn, XGBoost, Keras, NLP, computer vision (OpenCV), MLflow (tracking, registry, tracing), Databricks Mosaic AI, FastAPI, Docker, CI/CD</dd></div>
-            <div><dt>Data and cloud</dt><dd>Azure Databricks, Unity Catalog, Delta Lake, PySpark, SQL, Snowflake, AWS (S3, EC2, SageMaker), ETL pipelines</dd></div>
-            <div><dt>Languages, tools and BI</dt><dd>Python, SQL, R, Java, JavaScript, MATLAB, Bash, Git, Power BI, Tableau</dd></div>
+            <div><dt>Agentic AI and LLMs</dt><dd>LangGraph, LangChain, multi-agent orchestration, tool and function calling, AI safety guardrails, hybrid RAG, embeddings, knowledge graphs, Databricks Vector Search, prompt engineering, LLM evaluation, Ollama, Hugging Face, Claude Code, Codex</dd></div>
+            <div><dt>ML and MLOps</dt><dd>PyTorch, TensorFlow, scikit-learn, XGBoost, Keras, regression modeling, NLP, computer vision (OpenCV, YOLO), MLflow (tracking, registry, tracing), Databricks Mosaic AI, Docker, CI/CD, unit and integration testing</dd></div>
+            <div><dt>Data and cloud</dt><dd>Azure Databricks, Unity Catalog, Delta Lake, PySpark, Databricks Apps, Model Serving, AI Gateway, SQL, Snowflake, data warehousing, AWS (S3, EC2, SageMaker), Terraform, ETL pipelines</dd></div>
+            <div><dt>Security</dt><dd>OAuth 2.0, on-behalf-of-user authorization, service principals, least-privilege access control, input validation</dd></div>
+            <div><dt>Languages, tools and BI</dt><dd>Python, SQL, R, Java, JavaScript, MATLAB, Bash, FastAPI, Flask, React, Dash, Streamlit, REST APIs, Git, Linux, Power BI, Tableau</dd></div>
           </dl>
         </div>
       </div>
