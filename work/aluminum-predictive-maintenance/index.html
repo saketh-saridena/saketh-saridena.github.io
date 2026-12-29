@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Predictive maintenance for aluminum recycling | Saketh Saridena</title>
-  <meta name="description" content="A Random Forest that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
+  <meta name="description" content="A tuned tree-ensemble classifier that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
   <meta name="author" content="Saketh Saridena">
   <link rel="canonical" href="https://sakethsaridena.com/work/aluminum-predictive-maintenance/">
   <meta name="theme-color" content="#f4f7fc" media="(prefers-color-scheme: light)">
@@ -13,7 +13,7 @@
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="Saketh Saridena">
   <meta property="og:title" content="Predictive maintenance for aluminum recycling | Saketh Saridena">
-  <meta property="og:description" content="A Random Forest that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
+  <meta property="og:description" content="A tuned tree-ensemble classifier that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
   <meta property="og:url" content="https://sakethsaridena.com/work/aluminum-predictive-maintenance/">
   <meta property="og:image" content="https://sakethsaridena.com/assets/og-image.png">
   <meta property="og:image:type" content="image/png">
@@ -23,7 +23,7 @@
   <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Predictive maintenance for aluminum recycling | Saketh Saridena">
-  <meta name="twitter:description" content="A Random Forest that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
+  <meta name="twitter:description" content="A tuned tree-ensemble classifier that flags bad decoating cycles in aluminum scrap recycling from furnace sensor data: 469 of 498 bad cycles caught, 0.988 AUC.">
   <meta name="twitter:image" content="https://sakethsaridena.com/assets/og-image.png">
   <meta name="twitter:image:alt" content="Saketh Saridena, AI engineer and data scientist, on a navy card with a rising data line.">
 
@@ -107,6 +107,7 @@
         <li><a href="/#experience">Experience</a></li>
         <li><a href="/#work">Work</a></li>
         <li><a href="/#research">Research</a></li>
+        <li><a href="/#accolades">Accolades</a></li>
         <li><a href="/#about">About</a></li>
         <li><a href="/#contact">Contact</a></li>
       </ul>
@@ -154,14 +155,14 @@
           <li>Rebalanced the training data by oversampling bad cycles with SMOTE.</li>
           <li>Compared Logistic Regression, Random Forest and XGBoost.</li>
           <li>Tuned with GridSearchCV and 3-fold cross-validation over 243 hyperparameter combinations, optimizing recall on bad cycles.</li>
-          <li>Picked a Random Forest with the tuned settings.</li>
+          <li>Selected the best-performing tuned tree-ensemble model on held-out recall.</li>
         </ol>
         <p>Correlation analysis pointed to the strongest single sensors: B_15 (0.655), B_16 (0.631) and B_19 (0.613).</p>
 
         <h2>Results</h2>
         <figure class="chart square">
-          <img src="/assets/charts/aluminum-confusion-matrix.svg" width="415" height="379" loading="lazy" alt="Confusion matrix for the Random Forest on 3,239 held-out cycles: 2,588 good cycles predicted good, 153 good cycles flagged as bad, 29 bad cycles missed and 469 bad cycles caught.">
-          <figcaption>Random Forest on 3,239 held-out cycles.</figcaption>
+          <img src="/assets/charts/aluminum-confusion-matrix.svg" width="415" height="379" loading="lazy" alt="Confusion matrix for the tuned tree-ensemble classifier on 3,239 held-out cycles: 2,588 good cycles predicted good, 153 good cycles flagged as bad, 29 bad cycles missed and 469 bad cycles caught.">
+          <figcaption>Tuned tree-ensemble classifier on 3,239 held-out cycles.</figcaption>
         </figure>
         <ul>
           <li>Caught 469 of 498 bad cycles (94.2% recall) and missed 29.</li>
