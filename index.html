@@ -281,7 +281,7 @@
     <section class="section wrap" id="work" aria-labelledby="work-title">
       <div class="section-head">
         <h2 id="work-title">Selected work</h2>
-        <p>AI agents from my work at Applexus, an open-source tool for coding agents, and two data science projects with their results.</p>
+        <p>AI agents from my work at Applexus, two open-source tools for coding agents, and two data science projects with their results.</p>
       </div>
 
       <div class="work">
@@ -361,6 +361,41 @@
               </g>
             </svg>
           </figure>
+        </article>
+
+        <article class="banner on-navy feature" aria-labelledby="ag-title">
+          <div>
+            <p class="kicker">Open source, MIT license, 2026</p>
+            <h3 id="ag-title">agent-guard</h3>
+            <p class="feature-lede">Zero-dependency local security guardrails for coding agents and git pushes. One quote-aware POSIX shell parser and rule engine sits in front of tool calls and git pushes to block catastrophic deletes, remote-script pipes, public repo flips and credential exfiltration.</p>
+            <ul class="feature-points">
+              <li>Blocks destructive commands (rm -rf ~, curl | sh, force-push to main) while ignoring flags inside commit messages.</li>
+              <li>Blocks outbound exfiltration of ~/.ssh, ~/.aws/credentials, ~/.kube/config and scans secrets with redacted output.</li>
+              <li>Ships with 193 tests, Python 3.9+ stdlib only, full-history git audit and universal agent-guard exec.</li>
+            </ul>
+            <p class="agents-line">Works with Claude Code, Google Antigravity, Grok Build (Cursor), OpenAI Codex CLI and global git hooks.</p>
+            <a class="btn btn-primary" href="https://github.com/saketh-saridena/agent-guard">
+              <svg class="icon icon-sm" aria-hidden="true" focusable="false"><use href="#i-github"/></svg>
+              View agent-guard on GitHub
+            </a>
+          </div>
+          <div>
+            <p class="kicker" id="ag-guards">What it catches</p>
+            <ul class="voice-panel" aria-labelledby="ag-guards">
+              <li>
+                <span class="event-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span>
+                <div><p class="event">DENY [destructive_ops]</p><q>Blocked recursive rm targeting catastrophic path ~ and remote-script pipes into sh.</q></div>
+              </li>
+              <li>
+                <span class="event-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-lock"/></svg></span>
+                <div><p class="event">DENY [file_exfiltration]</p><q>Blocked outbound curl exfiltration of critical host credential ~/.aws/credentials.</q></div>
+              </li>
+              <li>
+                <span class="event-icon"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-check"/></svg></span>
+                <div><p class="event">ALLOW [agent-guard]</p><q>Quote-aware parser allows git commit -m "block --public and rm -rf /" cleanly.</q></div>
+              </li>
+            </ul>
+          </div>
         </article>
 
         <article class="banner on-navy feature" aria-labelledby="va-title">
